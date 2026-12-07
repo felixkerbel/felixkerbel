@@ -1,16 +1,15 @@
-## Hi there 👋
+# Felix Kerbel
 
-<!--
-**felixkerbel/felixkerbel** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I study Industrial Engineering / International Management at Pforzheim University. I’m interested in using data to understand how products and business processes perform.
 
-Here are some ideas to get you started:
+## Current project
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[Product Profit Analyzer](https://github.com/felixkerbel/product-profit-analyzer) is a Python project in development for analysing product revenue, contribution margin and operating profit from CSV data.
+
+## Background
+
+- University labs in SAP S/4HANA procurement and 3D modelling with SolidWorks.
+- Hands-on experience in component pre-assembly and quality documentation at Mercedes-Benz Sindelfingen.
+- German U20 ice hockey champion with Jungadler Mannheim (2024/25).
+
+[Connect on LinkedIn](https://www.linkedin.com/in/felix-kerbel-8539903b3/)
